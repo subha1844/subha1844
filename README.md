@@ -7,7 +7,7 @@ Passionate about building intelligent systems, exploring autonomous robotics, an
 - 🔭 **I’m currently working on:** AI-Powered Autonomous Mine Safety Robot and Autonomous Drone Systems.
 - 🌱 **I’m currently learning:** Python, C++, ROS 2, Linux, Ubuntu and Autonomous Robotics.
 - 👯 **I’m looking to collaborate on:** Robotics, Artificial Intelligence and Autonomous Systems projects.
-- 🤔 **I’m looking for help with:** Advanced Robotics, ROS 2, SLAM and Autonomous Navigation.
+- 🤔 **I’m looking for help with:** Robotics, ROS 2, and Autonomous Navigation.
 - 💬 **Ask me about:** Python, C, C++, ROS 2, Linux, Ubuntu and Robotics.
 - 📫 **How to reach me:** [GitHub Profile](https://github.com/subha1844)
 - 😄 **Pronouns:** He/Him
